@@ -1,0 +1,6 @@
+@SmallPro_ERP_HostAddress = http://localhost:5081
+
+GET {{SmallPro_ERP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
